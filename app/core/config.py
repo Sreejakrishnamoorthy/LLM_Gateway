@@ -1,5 +1,7 @@
 # lru_cache stands for Least Recently Used Cache.
-# It stores the result of a function so that subsequent calls with the same arguments can reuse the result instead of executing the function again.
+# It stores the result of a function so that subsequent calls
+# with the same arguments can reuse the result
+# instead of executing the function again.
 from functools import lru_cache
 from typing import Literal
 
