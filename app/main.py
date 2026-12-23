@@ -7,12 +7,10 @@ settings = get_settings()
 app = FastAPI(
     title=settings.app_name,
     version=settings.app_version,
-    description=(
-        "Intelligent LLM Gateway "
-        "and Evaluation Platform"
-    ),
+    description=("Intelligent LLM Gateway and Evaluation Platform"),
     debug=settings.debug,
 )
+
 
 @app.get("/")
 async def root():
@@ -21,6 +19,7 @@ async def root():
         "version": settings.app_version,
         "status": "running",
     }
+
 
 @app.get("/health/live")
 async def liveness():
